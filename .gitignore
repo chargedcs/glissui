@@ -1,0 +1,7 @@
+/work/
+/.gradle/
+/.gradle-user-home/
+/.android/
+/.kotlin/
+**/build/
+/local.properties

@@ -1,0 +1,20 @@
+# GlissUI
+
+GlissUI is the shared Jetpack Compose liquid-glass design system for the Gliss Android app suite (**Glissend**, **Glisscall**, and future apps).
+
+## Build and publish
+
+Run inside the Nix development shell from the repository root:
+
+```sh
+nix develop
+./gradlew :glissui:assembleRelease :glissui:lintRelease :glissui:publishToMavenLocal
+```
+
+## Invariants
+
+- **Zero permissions and zero components.** `glissui/src/main/AndroidManifest.xml` must stay `<manifest />` so consumer apps keep exact manifest allowlists.
+- **Single source of truth for visuals.** Theme tokens, Inter Variable font, Haze Glass 2.1.0 optics, floating dock physics, shared glyphs, contacts directory UI, and settings layout live here.
+- **Canadian English (`en-CA`).** Use Canadian English across prose, comments, UI copy, and commit messages unless an upstream API requires US spelling.
+- **Git identity.** Work on `master`. Commit with both author and committer set to `Gemini <200291788+gemini-code-assist@users.noreply.github.com>` without modifying global Git config.
+- **Licence.** Original code is dedicated to the public domain under the [Unlicense](UNLICENSE). Preserve third-party notices for Haze Glass 2.1.0 (Apache 2.0) and Inter Variable (SIL OFL).
