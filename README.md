@@ -73,6 +73,12 @@ nix develop
 
 Consumers pick up edits immediately when built alongside `../glissui`. Run `publishToMavenLocal` whenever updating standalone checkouts that rely on `mavenLocal()`.
 
+## Project links
+
+- **Source Code**: [worktree.ca/charged/glissui](https://worktree.ca/charged/glissui)
+- **Source Code (Mirror)**: [github.com/chargedcs/glissui](https://github.com/chargedcs/glissui)
+- **Apps using GlissUI**: [Glissend](https://worktree.ca/charged/glissend) · [Glisscall](https://worktree.ca/charged/glisscall)
+
 ## Licence
 
 GlissUI’s original code is dedicated to the public domain under the [Unlicense](UNLICENSE). Haze Glass 2.1.0 and the Gradle wrapper use the Apache License 2.0. The bundled Inter Variable font uses the SIL Open Font License.
