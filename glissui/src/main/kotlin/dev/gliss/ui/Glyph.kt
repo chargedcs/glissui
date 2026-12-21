@@ -21,8 +21,8 @@ import androidx.compose.ui.unit.dp
 
 enum class Symbol {
     Mark, Search, Compose, Back, Close, Send, Contact, Photo, Delete, More, Settings,
-    Call, Pin, Link, Wallpaper, Copy, Edit, Plus, Check, Gallery,
-    Recents, Keypad, EndCall, Mic, MicOff, Speaker, Bluetooth, Pause, Play,
+    Call, CallFilled, Pin, Link, Wallpaper, Copy, Edit, Plus, Check, Gallery,
+    Recents, Keypad, EndCall, EndCallFilled, Mic, MicOff, Speaker, Bluetooth, Pause, Play,
     Swap, Merge, AddCall, IncomingCall, OutgoingCall, MissedCall, BlockedCall,
     Voicemail, Backspace, Message, Info, Star, VolumeOff,
 }
@@ -121,9 +121,17 @@ fun Glyph(
             Symbol.Call -> {
                 drawPath(handsetPath(), colour, style = Stroke(stroke, join = StrokeJoin.Round))
             }
+            Symbol.CallFilled -> {
+                drawPath(handsetPath(), colour)
+            }
             Symbol.EndCall -> {
                 rotate(135f, pos(12f, 12f)) {
                     drawPath(handsetPath(), colour, style = Stroke(stroke, join = StrokeJoin.Round))
+                }
+            }
+            Symbol.EndCallFilled -> {
+                rotate(135f, pos(12f, 12f)) {
+                    drawPath(handsetPath(), colour)
                 }
             }
             Symbol.Pin -> {

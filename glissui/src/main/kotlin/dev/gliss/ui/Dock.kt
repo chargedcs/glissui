@@ -74,6 +74,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import dev.chrisbanes.haze.HazeInput
 import dev.chrisbanes.haze.HazeSourceRetention
 import dev.chrisbanes.haze.glass.ChromaticAberrationMode
@@ -607,17 +608,23 @@ fun LiquidDock(
                                     Column(
                                         horizontalAlignment = Alignment.CenterHorizontally,
                                         verticalArrangement = Arrangement.spacedBy(2.dp),
-                                        modifier = Modifier.graphicsLayer {
-                                            val boost = 1f + proximity * (if (dragging) 0.10f else 0.03f)
-                                            scaleX = boost
-                                            scaleY = boost
-                                        },
+                                        modifier = Modifier
+                                            .padding(horizontal = if (tabCount >= 4) 2.dp else 0.dp)
+                                            .graphicsLayer {
+                                                val boost = 1f + proximity * (if (dragging) 0.10f else 0.03f)
+                                                scaleX = boost
+                                                scaleY = boost
+                                            },
                                     ) {
                                         Glyph(tab.symbol, null, iconTint, size = 20.dp)
                                         Text(
                                             tab.label,
                                             color = fg,
-                                            style = type.labelMedium,
+                                            style = if (tabCount >= 4) {
+                                                type.labelMedium.copy(fontSize = 11.sp, letterSpacing = (-0.25).sp)
+                                            } else {
+                                                type.labelMedium
+                                            },
                                             maxLines = 1,
                                             overflow = TextOverflow.Ellipsis,
                                         )
