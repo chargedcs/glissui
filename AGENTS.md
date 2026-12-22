@@ -1,6 +1,6 @@
 # GlissUI
 
-GlissUI is the shared Jetpack Compose liquid-glass design system and backbone for **Glissuite** — a suite of fast, privacy-respecting FOSS Android apps with a unified liquid glass aesthetic (**Glissend**, **Glisscall**, and future apps).
+GlissUI is the shared Jetpack Compose liquid-glass design system and backbone for **Glissuite** — a suite of fast, privacy-respecting FOSS Android apps with a unified liquid glass aesthetic (**Glissend**, **Glisscall**, **Glisscalc**, and future apps).
 
 ## Build and publish
 

@@ -63,17 +63,18 @@ fun SettingsTabLayout(
     onWallpaperAccentChange: (Boolean) -> Unit,
     glassAppearance: GlassAppearance,
     onGlassAppearanceChange: (GlassAppearance) -> Unit,
-    hideContactNames: Boolean,
-    changeHideContactNames: (Boolean) -> Unit,
-    hideContactPhotos: Boolean,
-    changeHideContactPhotos: (Boolean) -> Unit,
-    contactsPermissionGranted: Boolean,
-    onRequestContactsPermission: () -> Unit,
-    contactsDenied: Boolean,
+    hideContactNames: Boolean = false,
+    changeHideContactNames: (Boolean) -> Unit = {},
+    hideContactPhotos: Boolean = false,
+    changeHideContactPhotos: (Boolean) -> Unit = {},
+    contactsPermissionGranted: Boolean = true,
+    onRequestContactsPermission: () -> Unit = {},
+    contactsDenied: Boolean = false,
     onOpenLink: (String) -> Unit,
     topPadding: Dp,
     extraSections: (LazyListScope.() -> Unit)? = null,
     listState: LazyListState = rememberLazyListState(),
+    showContactsSection: Boolean = true,
 ) {
     val colours = MaterialTheme.colorScheme
     val type = MaterialTheme.typography
@@ -133,31 +134,33 @@ fun SettingsTabLayout(
             }
         }
         extraSections?.invoke(this)
-        item(key = "settings-contacts") {
-            SettingsSectionCard {
-                Text("Contacts", sectionHeading, color = colours.onSurfaceVariant, style = type.labelMedium)
-                Spacer(Modifier.height(6.dp))
-                SettingsSwitchRow("Hide contact names", hideContactNames, changeHideContactNames)
-                HorizontalDivider(color = colours.outlineVariant.copy(alpha = 0.5f))
-                SettingsSwitchRow("Hide contact photos", hideContactPhotos, changeHideContactPhotos)
-                if (!contactsPermissionGranted) {
-                    Text(
-                        "Allow Contacts access to show contact names and photos.",
-                        Modifier.padding(top = 10.dp),
-                        color = colours.onSurfaceVariant,
-                        style = type.bodyMedium,
-                    )
-                    Spacer(Modifier.height(10.dp))
-                    Button(onClick = onRequestContactsPermission, shape = GlassPill) {
-                        Text("Allow Contacts")
+        if (showContactsSection) {
+            item(key = "settings-contacts") {
+                SettingsSectionCard {
+                    Text("Contacts", sectionHeading, color = colours.onSurfaceVariant, style = type.labelMedium)
+                    Spacer(Modifier.height(6.dp))
+                    SettingsSwitchRow("Hide contact names", hideContactNames, changeHideContactNames)
+                    HorizontalDivider(color = colours.outlineVariant.copy(alpha = 0.5f))
+                    SettingsSwitchRow("Hide contact photos", hideContactPhotos, changeHideContactPhotos)
+                    if (!contactsPermissionGranted) {
+                        Text(
+                            "Allow Contacts access to show contact names and photos.",
+                            Modifier.padding(top = 10.dp),
+                            color = colours.onSurfaceVariant,
+                            style = type.bodyMedium,
+                        )
+                        Spacer(Modifier.height(10.dp))
+                        Button(onClick = onRequestContactsPermission, shape = GlassPill) {
+                            Text("Allow Contacts")
+                        }
+                    } else if (contactsDenied) {
+                        Text(
+                            "Allow Contacts access in Android settings to show names and photos.",
+                            Modifier.padding(top = 10.dp),
+                            color = colours.onSurfaceVariant,
+                            style = type.bodyMedium,
+                        )
                     }
-                } else if (contactsDenied) {
-                    Text(
-                        "Allow Contacts access in Android settings to show names and photos.",
-                        Modifier.padding(top = 10.dp),
-                        color = colours.onSurfaceVariant,
-                        style = type.bodyMedium,
-                    )
                 }
             }
         }

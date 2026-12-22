@@ -25,6 +25,7 @@ enum class Symbol {
     Recents, Keypad, EndCall, EndCallFilled, Mic, MicOff, Speaker, Bluetooth, Pause, Play,
     Swap, Merge, AddCall, IncomingCall, OutgoingCall, MissedCall, BlockedCall,
     Voicemail, Backspace, Message, Info, Star, VolumeOff,
+    Calculator, Converter, Graph, Function,
 }
 
 @Composable
@@ -362,6 +363,43 @@ fun Glyph(
                     close()
                 }
                 drawPath(star, colour, style = Stroke(stroke, join = StrokeJoin.Round))
+            }
+            Symbol.Calculator -> {
+                drawRoundRect(colour, pos(4.8f, 3.5f), Size(14.4f * u, 17f * u), CornerRadius(3.0f * u), style = Stroke(stroke))
+                drawRoundRect(colour, pos(7.6f, 6.4f), Size(8.8f * u, 3.4f * u), CornerRadius(1.0f * u), style = Stroke(stroke * 0.85f))
+                drawCircle(colour, 1.35f * u, pos(8.9f, 13.3f))
+                drawCircle(colour, 1.35f * u, pos(15.1f, 13.3f))
+                drawCircle(colour, 1.35f * u, pos(8.9f, 17.2f))
+                drawCircle(colour, 1.35f * u, pos(15.1f, 17.2f))
+            }
+            Symbol.Converter -> {
+                line(4.5f, 8.6f, 19.5f, 8.6f)
+                line(15.6f, 5.0f, 19.5f, 8.6f)
+                line(15.6f, 12.2f, 19.5f, 8.6f)
+                line(19.5f, 15.4f, 4.5f, 15.4f)
+                line(8.4f, 11.8f, 4.5f, 15.4f)
+                line(8.4f, 19.0f, 4.5f, 15.4f)
+            }
+            Symbol.Graph -> {
+                line(4.6f, 4.4f, 4.6f, 19.4f)
+                line(4.6f, 19.4f, 19.8f, 19.4f)
+                val curve = Path().apply {
+                    moveTo(6.6f * u, 16.0f * u)
+                    cubicTo(9.4f * u, 7.0f * u, 12.4f * u, 17.4f * u, 18.8f * u, 6.6f * u)
+                }
+                drawPath(curve, colour, style = Stroke(stroke, cap = StrokeCap.Round, join = StrokeJoin.Round))
+            }
+            Symbol.Function -> {
+                val fPath = Path().apply {
+                    moveTo(15.4f * u, 5.6f * u)
+                    cubicTo(13.2f * u, 4.6f * u, 11.6f * u, 5.8f * u, 10.9f * u, 8.8f * u)
+                    lineTo(9.0f * u, 16.8f * u)
+                    cubicTo(8.5f * u, 18.8f * u, 7.2f * u, 19.8f * u, 5.6f * u, 19.1f * u)
+                }
+                drawPath(fPath, colour, style = Stroke(stroke, cap = StrokeCap.Round))
+                line(6.8f, 11.4f, 13.8f, 11.4f)
+                line(15.0f, 13.4f, 19.2f, 18.4f)
+                line(19.2f, 13.4f, 15.0f, 18.4f)
             }
         }
     }

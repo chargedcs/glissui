@@ -26,6 +26,7 @@
 | **GlissUI** | Shared liquid glass design system & backbone | [worktree.ca/charged/glissui](https://worktree.ca/charged/glissui) · [GitHub](https://github.com/chargedcs/glissui) |
 | **Glissend** | Fast, private SMS & MMS messaging | [worktree.ca/charged/glissend](https://worktree.ca/charged/glissend) · [GitHub](https://github.com/chargedcs/glissend) |
 | **Glisscall** | Fast, private phone & dialer | [worktree.ca/charged/glisscall](https://worktree.ca/charged/glisscall) · [GitHub](https://github.com/chargedcs/glisscall) |
+| **Glisscalc** | Fast, private scientific calculator, converter & grapher | [worktree.ca/charged/glisscalc](https://worktree.ca/charged/glisscalc) · [GitHub](https://github.com/chargedcs/glisscalc) |
 
 ## Components
 
@@ -92,7 +93,7 @@ Consumers pick up edits immediately when built alongside `../glissui`. Run `publ
 
 - **Source Code**: [worktree.ca/charged/glissui](https://worktree.ca/charged/glissui)
 - **Source Code (Mirror)**: [github.com/chargedcs/glissui](https://github.com/chargedcs/glissui)
-- **Glissuite apps**: [Glissend](https://worktree.ca/charged/glissend) ([GitHub mirror](https://github.com/chargedcs/glissend)) · [Glisscall](https://worktree.ca/charged/glisscall) ([GitHub mirror](https://github.com/chargedcs/glisscall))
+- **Glissuite apps**: [Glissend](https://worktree.ca/charged/glissend) ([GitHub mirror](https://github.com/chargedcs/glissend)) · [Glisscall](https://worktree.ca/charged/glisscall) ([GitHub mirror](https://github.com/chargedcs/glisscall)) · [Glisscalc](https://worktree.ca/charged/glisscalc) ([GitHub mirror](https://github.com/chargedcs/glisscalc))
 
 ## Licence
 
