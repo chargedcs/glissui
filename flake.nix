@@ -1,5 +1,5 @@
 {
-  description = "GlissUI shared Android library build tools";
+  description = "GlissUI — shared Android liquid glass library for Glissuite";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/93a9ed0a866099a230ed5146a5bb7d16fd5c9b14";
 

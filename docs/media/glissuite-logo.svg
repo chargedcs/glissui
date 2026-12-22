@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Glissuite and GlissUI logo">
+  <defs>
+    <!-- Outer squircle matching |x|^4.6 + |y|^4.6 <= 236^4.6 centred at (256, 256) -->
+    <clipPath id="squircle">
+      <path d="M256,20 C414,20 492,98 492,256 C492,414 414,492 256,492 C98,492 20,414 20,256 C20,98 98,20 256,20 Z"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#squircle)">
+    <!-- Midnight navy base -->
+    <rect width="512" height="512" fill="#102A42"/>
+
+    <!-- Back frosted seafoam glass pane with specular rim -->
+    <rect x="200.75" y="122.75" width="188.5" height="188.5" rx="32.25" ry="32.25" fill="#4A9A9C" stroke="#78CCC8" stroke-width="3.5"/>
+
+    <!-- Negative-space separation channel -->
+    <rect x="110" y="188" width="214" height="214" rx="42" ry="42" fill="#102A42"/>
+
+    <!-- Front luminous mint-aqua glass pane -->
+    <rect x="121" y="199" width="192" height="192" rx="34" ry="34" fill="#A6F4E5"/>
+
+    <!-- Refractive four-point optical prism cutout -->
+    <path d="M217,241 C222,276 236,290 271,295 C236,300 222,314 217,349 C212,314 198,300 163,295 C198,290 212,276 217,241 Z" fill="#102A42"/>
+  </g>
+</svg>

@@ -1,16 +1,31 @@
+<p align="center">
+  <img src="docs/media/glissuite-logo.png" width="96" height="96" alt="Glissuite and GlissUI logo">
+</p>
+
 <h1 align="center">GlissUI</h1>
 
 <p align="center">
-  <strong>Shared liquid glass design system for the Gliss suite.</strong><br>
-  Reusable Jetpack Compose theme tokens, refractive optics, floating dock chrome, vector glyphs, and core screens for Android apps.
+  <strong>Shared liquid glass design system and backbone for Glissuite.</strong><br>
+  Reusable Jetpack Compose theme tokens, refractive optics, floating dock chrome, vector glyphs, and core screens powering fast, privacy-respecting FOSS Android apps.
 </p>
 
 <p align="center">
+  <a href="#glissuite">Glissuite</a> ·
   <a href="#components">Components</a> ·
   <a href="#usage">Usage</a> ·
   <a href="#development">Development</a> ·
   <a href="UNLICENSE">Unlicense</a>
 </p>
+
+## Glissuite
+
+**Glissuite** is a suite of fast, privacy-respecting FOSS Android apps with a unified liquid glass aesthetic. Every app is built on GlissUI with zero accounts, analytics, or app-level internet permissions, and dedicates its original code to the public domain under the Unlicense.
+
+| Project | Role | Source & Mirror |
+| --- | --- | --- |
+| **GlissUI** | Shared liquid glass design system & backbone | [worktree.ca/charged/glissui](https://worktree.ca/charged/glissui) · [GitHub](https://github.com/chargedcs/glissui) |
+| **Glissend** | Fast, private SMS & MMS messaging | [worktree.ca/charged/glissend](https://worktree.ca/charged/glissend) · [GitHub](https://github.com/chargedcs/glissend) |
+| **Glisscall** | Fast, private phone & dialer | [worktree.ca/charged/glisscall](https://worktree.ca/charged/glisscall) · [GitHub](https://github.com/chargedcs/glisscall) |
 
 ## Components
 
@@ -77,7 +92,7 @@ Consumers pick up edits immediately when built alongside `../glissui`. Run `publ
 
 - **Source Code**: [worktree.ca/charged/glissui](https://worktree.ca/charged/glissui)
 - **Source Code (Mirror)**: [github.com/chargedcs/glissui](https://github.com/chargedcs/glissui)
-- **Apps using GlissUI**: [Glissend](https://worktree.ca/charged/glissend) · [Glisscall](https://worktree.ca/charged/glisscall)
+- **Glissuite apps**: [Glissend](https://worktree.ca/charged/glissend) ([GitHub mirror](https://github.com/chargedcs/glissend)) · [Glisscall](https://worktree.ca/charged/glisscall) ([GitHub mirror](https://github.com/chargedcs/glisscall))
 
 ## Licence
 
